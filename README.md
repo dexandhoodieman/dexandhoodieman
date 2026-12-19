@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Threat Decoded: Hacks explained in 60 seconds" width="100%">
+    <img src="/dexandhoodieman/assets/banner-light.png" alt="Threat Decoded: Hacks explained in 60 seconds" width="100%">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@
 We're the two stick figures behind **Threat Decoded**, a channel of short, hand-drawn videos that explain real cyber attacks in about a minute.
 
 <p align="center">
-  <img src="assets/meet-dex-and-hoodie-man.png" alt="Dex holding a phone while Hoodie Man points at a fake 'Your account is blocked' pop-up" width="80%">
+  <img src="/dexandhoodieman/assets/meet-dex-and-hoodie-man.png" alt="Dex holding a phone while Hoodie Man points at a fake 'Your account is blocked' pop-up" width="80%">
 </p>
 
 | | Who | What they do |
